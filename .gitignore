@@ -1,0 +1,33 @@
+# Public source allowlist. Everything else stays local by default.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/package.json
+!/package-lock.json
+!/build.mjs
+!/dist/
+!/dist/orca-plugin.json
+!/src/
+!/src/editor.html
+!/src/ui.js
+!/src/worker.mjs
+!/tests/
+!/tests/test.mjs
+!/tests/host.mjs
+
+# Private development material (also excluded by the default rule)
+AGENTS.md
+.agents/
+agents/
+.codex/
+.codegraph/
+openspec/
+docs/
+*.docx
+*.doc
+*.pdf
+*.xlsx
+*.pptx
+.env*
+node_modules/
