@@ -1,4 +1,4 @@
-# Orca LSP
+# C/C++ Navigator
 
 独立社区插件，面向 Windows 上的 Orca 1.4.328 及以上版本，支持本机和运行中的 WSL 工作区。
 
@@ -10,7 +10,7 @@
 orca plugin install https://github.com/fulangxu/orca-lsp.git
 ```
 
-首次安装时核对发布者 `fulangxu`、权限和来源，再按 Orca 返回的指纹确认。Git 仓库已包含运行产物，无需自行构建。
+首次安装时核对插件标识 `fulangxu.cpp-navigator`、权限和来源，再按 Orca 返回的指纹确认。Git 仓库已包含运行产物，无需自行构建。
 
 从源码构建需要 Node.js 22。运行 `npm ci` 和 `npm run build`，用 `orca plugin validate ./dist` 核对产物，在 Orca 的开发目录中添加 dist。不要同时加载根目录及 dist。仅批准可信来源。
 
