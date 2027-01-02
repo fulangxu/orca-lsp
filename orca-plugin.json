@@ -1,0 +1,26 @@
+{
+  "manifestVersion": 2,
+  "id": "orca-lsp",
+  "name": "Orca LSP",
+  "version": "0.1.0",
+  "description": "检索 Windows 和 WSL 工程中的 C/C++ 头文件，用 clangd 解析包含项、查询符号和定义。",
+  "engines": { "orca": ">=1.4.328" },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "lib/worker.mjs",
+  "contributes": {
+    "panels": [
+      {
+        "id": "orca-lsp",
+        "title": "C/C++ 索引",
+        "icon": "blocks",
+        "entry": "src/panel.tsx",
+        "ui": "components"
+      }
+    ]
+  },
+  "capabilities": [
+    { "kind": "workspace:read" },
+    { "kind": "workspace:write" }
+  ]
+}
