@@ -1,6 +1,6 @@
 {
   "manifestVersion": 2,
-  "id": "cpp-navigator",
+  "id": "lsp-navigator",
   "name": "C/C++ Navigator",
   "version": "0.1.0",
   "description": "检索 Windows 和 WSL 工程中的 C/C++ 头文件，用 clangd 解析包含项、查询符号和定义。",
@@ -11,7 +11,7 @@
   "contributes": {
     "panels": [
       {
-        "id": "cpp-navigator",
+        "id": "lsp-navigator",
         "title": "C/C++ 索引",
         "icon": "blocks",
         "entry": "src/panel.tsx",
