@@ -1,4 +1,4 @@
-# C/C++ Navigator
+# LSP Navigator
 
 独立社区插件，面向 Windows 上的 Orca 1.4.328 及以上版本，支持本机和运行中的 WSL 工作区。
 
